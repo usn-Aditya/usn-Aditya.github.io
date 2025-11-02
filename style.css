@@ -1,0 +1,35 @@
+.jumbotron {
+  padding-top: 7rem;
+  background-color: rgb(149, 110, 78);
+  position: relative;
+  z-index: 1;
+}
+.jumbotron svg {
+  pointer-events: none;
+  display: block;
+}
+
+.lead {
+  color: rgb(61, 55, 55);
+}
+
+#projects {
+  background-color: #956e4e;
+  padding: 50px 0 60px 0;
+  margin-top: 0;
+}
+
+body {
+  padding-top: 50px;
+}
+
+.navbar {
+  z-index: 99999 !important;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+section {
+  padding-top: 5rem;
+}
